@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catoonik | Ingeniería Multimedia & Diseño 3D</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Portafolio de Catoonik - Ingeniero Multimedia especializado en Diseño 3D, Motion Graphics, Desarrollo de Videojuegos y AR/VR.">
+    <meta name="keywords" content="Catoonik, Ingeniero Multimedia, Diseño 3D, Blender, Unreal Engine, After Effects, Unity, Spark AR, Realidad Aumentada, Realidad Virtual">
+    <meta name="author" content="Catoonik">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-ring">
+                <div class="loader-glow-emerald"></div>
+                <div class="loader-glow-purple"></div>
+            </div>
+            <div class="loader-text">CATOONIK</div>
+            <div class="loader-sub">Inicializando Entorno 3D...</div>
+        </div>
+    </div>
+
+    <!-- 3D Scene Background Canvas -->
+    <div id="canvas-container">
+        <canvas id="webgl-canvas"></canvas>
+    </div>
+
+    <!-- Main Container -->
+    <div id="app-container" class="scroll-locked">
+        
+        <!-- SECTION 1: HERO VIEW (Static Initial Fold) -->
+        <section id="hero-section" class="hero-section">
+            <div class="hero-overlay">
+                <div class="hero-text-block">
+                    <div class="glow-tag">INGENIERÍA MULTIMEDIA</div>
+                    <h1 class="hero-title text-gradient">Catoonik</h1>
+                    <p class="hero-subtitle">
+                        <span>Diseño 3D</span>
+                        <span class="dot">•</span>
+                        <span>Motion Graphics</span>
+                        <span class="dot">•</span>
+                        <span>Game Dev</span>
+                        <span class="dot">•</span>
+                        <span>AR/VR</span>
+                    </p>
+                    <div class="hero-divider"></div>
+                    <p class="hero-tagline">Creando experiencias digitales inmersivas y dimensiones interactivas donde el arte y la creatividad se fusionan.</p>
+                </div>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div id="scroll-indicator" class="scroll-indicator">
+                <span class="scroll-text">Desliza para explorar</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO PAGES (Scrollable Content, initially hidden or reachable) -->
+        <div id="portfolio-content" class="portfolio-content hidden-initially">
+            
+            <!-- SECTION 2: ACERCA DE MÍ -->
+            <section id="about" class="content-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <span class="section-number">01.</span>
+                        <h2>Sobre Mí</h2>
+                        <div class="section-line"></div>
+                    </div>
+                    
+                    <div class="grid-layout about-grid">
+                        <div class="glass-card about-main">
+                            <h3>Ingeniería & Arte Digital</h3>
+                            <p>Hola, soy <strong>Catoonik</strong>, un creador digital enfocado en la frontera del diseño 2D/3D y el desarrollo tecnológico. Conecto la rigurosidad del código con la expresión fluida del arte multimedia.</p>
+                            <p>Mi misión es construir mundos tridimensionales Y experiencias interactivas que cautiven y cuenten historias. Trabajo activamente en el modelado y animación de entornos virtuales, el desarrollo técnico en motores de videojuegos y la creación de experiencias inmersivas para realidad extendida (XR).</p>
+                        </div>
+                        
+                        <div class="glass-card about-stats">
+                            <div class="stat-item">
+                                <span class="stat-num text-gradient">2D/3D</span>
+                                <span class="stat-label">Diseño & Modelado</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num text-gradient">AR/VR</span>
+                                <span class="stat-label">Realidad Aumentada & Virtual</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num text-gradient">VFX</span>
+                                <span class="stat-label">Audiovisual</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: PROYECTOS -->
+            <section id="projects" class="content-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <span class="section-number">02.</span>
+                        <h2>Proyectos</h2>
+                        <div class="section-line"></div>
+                    </div>
+
+                    <div class="grid-layout projects-grid">
+                        
+                        <!-- Project 1 -->
+                        <a class="project-link" href="https://drive.google.com/drive/folders/1lGmBpFBOuy9ttBzFOnlvg22dSF06_YDG?usp=sharing" target="_blank" rel="noopener" aria-label="Abrir carpeta de Drive del proyecto de Motion Graphic">
+                            <div class="glass-card project-card">
+                                <div class="project-media">
+                                    <div class="project-overlay-glow violet-glow"></div>
+                                    <div class="project-badge">Motion graphics / Edición</div>
+                                    <div class="project-placeholder-img img-vr">
+                                        <div class="project-collage collage-3">
+                                            <img src="img/Proyectos/motion%20graphic/video1.png" alt="Video publicitario 1">
+                                            <img src="img/Proyectos/motion%20graphic/video2.png" alt="Video publicitario 2">
+                                            <img src="img/Proyectos/motion%20graphic/video3.png" alt="Video publicitario 3">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="project-info">
+                                <h3>Videos Publicitarios</h3>
+                                <p>Ediciones de videos dopaminicos cortos de alta retención en formatos reel para redes sociales con el fin de promocionar eventos, productos o empresas.</p>
+                                <div class="project-tags">
+                                    <span>Capcut</span>
+                                    <span>After effects</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 2 -->
+                        <a class="project-link" href="https://drive.google.com/drive/folders/1Q3KIuwZsaevMzswa5ZZOVCporIsWJx8l?usp=sharing" target="_blank" rel="noopener" aria-label="Abrir carpeta de Drive del proyecto de Animación 3D">
+                            <div class="glass-card project-card">
+                                <div class="project-media">
+                                    <div class="project-overlay-glow emerald-glow"></div>
+                                    <div class="project-badge">Animación 3D</div>
+                                    <div class="project-placeholder-img img-unreal">
+                                        <div class="project-collage collage-2">
+                                            <img src="img/Proyectos/Animacion%203d/animacion1.png" alt="Animación 3D 1">
+                                            <img src="img/Proyectos/Animacion%203d/animacion2.png" alt="Animación 3D 2">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="project-info">
+                                <h3>Animación de entornos digitales</h3>
+                                <p>Corto animado de fabrica virtual con objetos y personajes ficticios capaces de desbordar su propia personalidad.</p>
+                                <div class="project-tags">
+                                    <span>Blender</span>
+                                    <span>Premiere</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 3 -->
+                        <a class="project-link" href="https://drive.google.com/drive/folders/17dFtJe-_q7huTblCyDcR3jWwENvM9H35?usp=sharing" target="_blank" rel="noopener" aria-label="Abrir carpeta de Drive del proyecto de AR">
+                            <div class="glass-card project-card">
+                                <div class="project-media">
+                                    <div class="project-overlay-glow violet-glow"></div>
+                                    <div class="project-badge">Realidad Aumentada y Virtual</div>
+                                    <div class="project-placeholder-img img-ar">
+                                        <div class="project-collage collage-3">
+                                            <img src="img/Proyectos/AR/AR1.png" alt="AR 1">
+                                            <img src="img/Proyectos/AR/AR2.png" alt="AR 2">
+                                            <img src="img/Proyectos/AR/AR3.png" alt="AR 3">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="project-info">
+                                <h3>Objetos interactivos cobrando vida en la pantalla</h3>
+                                <p>Ojetos diseñdos en 3D y transformados en AR para campañas publicitarias o juegos interactivos fusionando lo real lo.</p>
+                                <div class="project-tags">
+                                    <span>Unity</span>
+                                    <span>Blender</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 4 -->
+                        <a class="project-link" href="https://drive.google.com/drive/folders/1s0EYBSvmKgXVGhIOVCY_c-_jfp01PQt2?usp=sharing" target="_blank" rel="noopener" aria-label="Abrir carpeta de Drive del proyecto de Videojuegos">
+                            <div class="glass-card project-card">
+                                <div class="project-media">
+                                    <div class="project-overlay-glow emerald-glow"></div>
+                                    <div class="project-badge">Desarrollo de Videojuegos</div>
+                                    <div class="project-placeholder-img img-motion">
+                                        <div class="project-collage collage-2">
+                                            <img src="img/Proyectos/Videojuegos/videojuego1.png" alt="Videojuego 1">
+                                            <img src="img/Proyectos/Videojuegos/videojuego2.png" alt="Videojuego 2">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="project-info">
+                                <h3>Mundo postapocaliptico futurista</h3>
+                                <p>Videjuego de estilo cyberpunk con entornos detallados y personajes caracterizados.</p>
+                                <div class="project-tags">
+                                    <span>Unreal Engine 5</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 4: HABILIDADES -->
+            <section id="skills" class="content-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <span class="section-number">03.</span>
+                        <h2>Habilidades</h2>
+                        <div class="section-line"></div>
+                    </div>
+
+                    <div class="grid-layout skills-grid">
+                        
+                        <!-- Tool 1: Blender -->
+                        <div class="glass-card skill-card hover-glow-emerald">
+                            <div class="skill-header">
+                                <div class="skill-icon-wrap bg-blender">
+                                    <i class="fa-solid fa-cube"></i>
+                                </div>
+                                <span class="skill-name">Blender 3D</span>
+                            </div>
+                            <p>Modelado poligonal avanzado, esculpido digital, retopología, texturizado procedural, rigging y animación en loops.</p>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width: 90%; background: linear-gradient(90deg, #00fa9a, #8a2be2);"></div>
+                            </div>
+                            <span class="progress-pct">90%</span>
+                        </div>
+
+                        <!-- Tool 2: Unreal Engine -->
+                        <div class="glass-card skill-card hover-glow-purple">
+                            <div class="skill-header">
+                                <div class="skill-icon-wrap bg-unreal">
+                                    <i class="fa-solid fa-gamepad"></i>
+                                </div>
+                                <span class="skill-name">Unreal Engine</span>
+                            </div>
+                            <p>Programación visual con Blueprints, materiales avanzados, iluminación con Lumen, secuenciador cinematográfico y Niagara FX.</p>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width: 85%; background: linear-gradient(90deg, #8a2be2, #00fa9a);"></div>
+                            </div>
+                            <span class="progress-pct">85%</span>
+                        </div>
+
+                        <!-- Tool 3: After Effects -->
+                        <div class="glass-card skill-card hover-glow-emerald">
+                            <div class="skill-header">
+                                <div class="skill-icon-wrap bg-ae">
+                                    <i class="fa-solid fa-film"></i>
+                                </div>
+                                <span class="skill-name">After Effects</span>
+                            </div>
+                            <p>Motion Graphics, composición 2.5D, efectos visuales (VFX), expresiones Javascript, rotoscopia y keyframing avanzado.</p>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width: 92%; background: linear-gradient(90deg, #00fa9a, #8a2be2);"></div>
+                            </div>
+                            <span class="progress-pct">92%</span>
+                        </div>
+
+                        <!-- Tool 4: Unity -->
+                        <div class="glass-card skill-card hover-glow-purple">
+                            <div class="skill-header">
+                                <div class="skill-icon-wrap bg-unity">
+                                    <i class="fa-solid fa-cubes"></i>
+                                </div>
+                                <span class="skill-name">Unity</span>
+                            </div>
+                            <p>Desarrollo en C#, integraciones XR (AR Foundation, XR Interaction Toolkit), optimización en móviles y render pipeline URP.</p>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width: 88%; background: linear-gradient(90deg, #8a2be2, #00fa9a);"></div>
+                            </div>
+                            <span class="progress-pct">88%</span>
+                        </div>
+
+                        <!-- Tool 5: CapCut -->
+                        <div class="glass-card skill-card hover-glow-emerald">
+                            <div class="skill-header">
+                                <div class="skill-icon-wrap bg-capcut">
+                                    <i class="fa-solid fa-scissors"></i>
+                                </div>
+                                <span class="skill-name">CapCut</span>
+                            </div>
+                            <p>Edición rápida y dinámica de video, transiciones, efectos de sonido integrados, plantillas personalizadas y optimización de formatos para redes sociales.</p>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width: 95%; background: linear-gradient(90deg, #00fa9a, #8a2be2);"></div>
+                            </div>
+                            <span class="progress-pct">95%</span>
+                        </div>
+
+                        <!-- Tool 6: Photoshop -->
+                        <div class="glass-card skill-card hover-glow-purple">
+                            <div class="skill-header">
+                                <div class="skill-icon-wrap bg-ps">
+                                    <i class="fa-solid fa-image"></i>
+                                </div>
+                                <span class="skill-name">Photoshop</span>
+                            </div>
+                            <p>Retoque fotográfico avanzado, composición digital, creación de texturas para modelos 3D, mate painting y diseño de interfaces de usuario.</p>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width: 90%; background: linear-gradient(90deg, #8a2be2, #00fa9a);"></div>
+                            </div>
+                            <span class="progress-pct">90%</span>
+                        </div>
+
+                        <!-- Tool 7: Illustrator -->
+                        <div class="glass-card skill-card hover-glow-emerald">
+                            <div class="skill-header">
+                                <div class="skill-icon-wrap bg-ai">
+                                    <i class="fa-solid fa-bezier-curve"></i>
+                                </div>
+                                <span class="skill-name">Illustrator</span>
+                            </div>
+                            <p>Creación de gráficos vectoriales complejos, diseño de logotipos e identidad de marca, ilustración digital y optimización de assets SVG.</p>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width: 88%; background: linear-gradient(90deg, #00fa9a, #8a2be2);"></div>
+                            </div>
+                            <span class="progress-pct">88%</span>
+                        </div>
+
+                        <!-- Tool 8: VS Code -->
+                        <div class="glass-card skill-card hover-glow-purple">
+                            <div class="skill-header">
+                                <div class="skill-icon-wrap bg-vscode">
+                                    <i class="fa-solid fa-code"></i>
+                                </div>
+                                <span class="skill-name">VS Code</span>
+                            </div>
+                            <p>Desarrollo de código limpio y estructurado en C#, JavaScript, HTML/CSS, e integraciones con frameworks 3D interactivos.</p>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width: 85%; background: linear-gradient(90deg, #8a2be2, #00fa9a);"></div>
+                            </div>
+                            <span class="progress-pct">85%</span>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: CONTACTO -->
+            <section id="contact" class="content-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <span class="section-number">04.</span>
+                        <h2>Contacto</h2>
+                        <div class="section-line"></div>
+                    </div>
+
+                    <div class="grid-layout contact-grid">
+                        <div class="glass-card contact-info-card">
+                            <h3>¿Listo para materializar tu idea?</h3>
+                            <p>Estoy disponible para colaboraciones, proyectos de diseño 3D, realidad extendida, desarrollos interactivos y oportunidades freelance. ¡Escríbeme!</p>
+                            
+                            <ul class="contact-links">
+                                <li>
+                                    <i class="fa-solid fa-envelope text-gradient"></i>
+                                    <a href="mailto:hola@catoonik.com">https://www.instagram.com/catoonik?igsh=Z2xsaXA4ODRmMGx2</a>
+                                </li>
+                                <li>
+                                    <i class="fa-solid fa-location-dot text-gradient"></i>
+                                    <span>Global / Remoto</span>
+                                </li>
+                            </ul>
+
+                            <div class="social-icons">
+                                <a href="#" aria-label="Artstation" class="social-icon"><i class="fa-brands fa-artstation"></i></a>
+                                <a href="#" aria-label="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                                <a href="#" aria-label="Instagram" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#" aria-label="GitHub" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="glass-card contact-form-card">
+                            <form id="contact-form" onsubmit="event.preventDefault(); alert('¡Mensaje enviado con éxito! (Demo)');">
+                                <div class="form-group">
+                                    <label for="name">Nombre</label>
+                                    <input type="text" id="name" required placeholder="Ingresa tu nombre">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Correo Electrónico</label>
+                                    <input type="email" id="email" required placeholder="nombre@correo.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Mensaje</label>
+                                    <textarea id="message" rows="5" required placeholder="Cuéntame sobre tu proyecto..."></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn">
+                                    <span>Enviar Mensaje</span>
+                                    <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="portfolio-footer">
+                <div class="footer-content">
+                    <p class="copyright">&copy; 2026 Catoonik. Todos los derechos reservados.</p>
+                    <p class="designed-by">Diseñado & Desarrollado con <i class="fa-solid fa-heart neon-heart"></i> por Catoonik</p>
+                </div>
+            </footer>
+
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <!-- Three.js Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <!-- Three.js GLTFLoader -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+    
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <!-- GSAP ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Main JS Application Logic -->
+    <script src="main.js"></script>
+</body>
+</html>
+
